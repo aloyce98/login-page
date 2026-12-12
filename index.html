@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <button onclick="showLogin()">Login</button>
+        </nav>
+    </header>
+    <div class="login-box" id="loginBox">
+        <button class="close-btn" onclick="hideLogin()">x</button>
+        <h2>Login</h2>
+        <form onsubmit="loginUser(event)">
+
+            <div class="input-box">
+                <input type="email" required>
+                <label>Email</label> 
+                <span>✉</span>
+
+            </div>
+            <div class="input-box">
+                <input type="password" required>
+                <label>Password</label> 
+                <span>🔒</span>
+
+            </div>
+            <div class="remember-forgot">
+                <label>
+                    <input type="checkbox">Remember Me
+                </label>
+
+                <a href="#" onclick="forgot-Password()">Forgot Password?</a>
+            </div>
+            <button type="submit" class="login-btn">Login</button>
+            <div class="register-link">
+                <p>
+                    Don't have an account?
+                    <a href="#" onclick="regiserUser()">Register</a>
+                </p>
+            </div>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
